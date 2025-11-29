@@ -1,0 +1,130 @@
+-------------------- Loading schema and data: --------------------
+
+psql:schema.ddl:37: NOTICE:  drop cascades to 13 other objects
+DETAIL:  drop cascades to table hosts
+drop cascades to table properties
+drop cascades to table cityproperties
+drop cascades to table waterproperties
+drop cascades to table waterfeatures
+drop cascades to table luxuries
+drop cascades to table propertyluxuries
+drop cascades to table guests
+drop cascades to table rentals
+drop cascades to table rentalweeks
+drop cascades to table rentalguests
+drop cascades to table propertyratings
+drop cascades to table hostratings
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+SET
+INSERT 0 6
+INSERT 0 3
+INSERT 0 5
+INSERT 0 5
+INSERT 0 2
+INSERT 0 6
+INSERT 0 6
+INSERT 0 3
+INSERT 0 4
+INSERT 0 5
+INSERT 0 20
+INSERT 0 20
+INSERT 0 20
+INSERT 0 40
+INSERT 0 5
+INSERT 0 15
+INSERT 0 12
+INSERT 0 5
+INSERT 0 5
+
+-------------------- Query 1: -----------------------------------
+
+SET
+       luxury_name        | property_count
+--------------------------+----------------
+ concierge service        |              1
+ daily breakfast delivery |              0
+ daily cleaning           |              1
+ hot tub                  |              1
+ laundry service          |              0
+ sauna                    |              1
+(6 rows)
+
+
+
+-------------------- Query 2: -----------------------------------
+
+SET
+CREATE VIEW
+     status     |     avg_rating     | num_rentals
+----------------+--------------------+-------------
+ At Capacity    | 2.8000000000000000 |          20
+ Below Capacity | 4.8000000000000000 |          20
+(2 rows)
+
+
+DROP VIEW
+
+-------------------- Query 3: -----------------------------------
+
+SET
+CREATE VIEW
+CREATE VIEW
+         email         | num_ratings |     avg_rating     | max_price
+-----------------------+-------------+--------------------+-----------
+ beta_host@luxury.com  |          12 | 5.0000000000000000 |   3900.00
+ alpha_host@luxury.com |          15 | 5.0000000000000000 |   1500.00
+(2 rows)
+
+
+DROP VIEW
+DROP VIEW
+
+-------------------- Query 4: -----------------------------------
+
+SET
+CREATE VIEW
+ property_type |    avg_extra_guests
+---------------+------------------------
+ City          | 1.00000000000000000000
+ Water         | 0.25000000000000000000
+ Other         |
+(3 rows)
+
+
+DROP VIEW
+
+-------------------- Query 5: -----------------------------------
+
+SET
+CREATE VIEW
+ property_id | highest_price | lowest_price | price_range | range_marker
+-------------+---------------+--------------+-------------+--------------
+           8 |       3100.00 |      2800.00 |      300.00 | *
+          10 |       3900.00 |      3600.00 |      300.00 | *
+           6 |       2300.00 |      2000.00 |      300.00 | *
+           7 |       2700.00 |      2400.00 |      300.00 | *
+           9 |       3500.00 |      3200.00 |      300.00 | *
+           1 |       1100.00 |      1000.00 |      100.00 |
+           3 |       1350.00 |      1300.00 |       50.00 |
+           4 |       1450.00 |      1400.00 |       50.00 |
+           2 |       1250.00 |      1200.00 |       50.00 |
+           5 |       1500.00 |      1500.00 |        0.00 |
+(10 rows)
+
+
+DROP VIEW
